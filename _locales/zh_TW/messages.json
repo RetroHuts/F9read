@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "F9read - Edge 沉浸式閱讀器模式快捷啟動"
+  },
+  "extDescription": {
+    "message": "在網頁中按 F9，或點擊擴充功能圖示，將目前頁面強制改寫為 read: 位址以啟動 Edge 閱讀器模式。"
+  },
+  "actionTitle": {
+    "message": "開啟閱讀器模式"
+  },
+  "commandOpenReaderMode": {
+    "message": "為目前分頁開啟 Edge 閱讀器模式"
+  },
+  "errorInvalidPageUrl": {
+    "message": "目前頁面網址無效，無法切換到閱讀器模式。"
+  },
+  "errorUnsupportedProtocol": {
+    "message": "僅支援 http/https 頁面一鍵切換閱讀器模式。"
+  },
+  "errorCannotLocateTab": {
+    "message": "無法定位目前分頁。"
+  },
+  "logPrefix": {
+    "message": "Edge 閱讀器模式快捷啟動:"
+  },
+  "toastTakeoverFailed": {
+    "message": "擴充功能未能接管此頁的 F9。\n可點擊擴充功能圖示重試。"
+  },
+  "toastCannotSwitchReaderMode": {
+    "message": "目前頁面暫時無法切換閱讀器模式。"
+  }
+}

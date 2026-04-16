@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "F9read - An Edge Immersive Reader Mode Quick Launcher"
+  },
+  "extDescription": {
+    "message": "Press F9 or click the extension icon to force-open the current page with the read: scheme in Edge Reader Mode."
+  },
+  "actionTitle": {
+    "message": "Open Reader Mode"
+  },
+  "commandOpenReaderMode": {
+    "message": "Open Edge Reader Mode for the current tab"
+  },
+  "errorInvalidPageUrl": {
+    "message": "The current page URL is invalid and cannot be switched to Reader Mode."
+  },
+  "errorUnsupportedProtocol": {
+    "message": "Only http/https pages are supported for one-click Reader Mode."
+  },
+  "errorCannotLocateTab": {
+    "message": "Unable to locate the current tab."
+  },
+  "logPrefix": {
+    "message": "Edge Reader Mode Quick Launcher:"
+  },
+  "toastTakeoverFailed": {
+    "message": "The extension could not handle F9 on this page.\nClick the extension icon to try again."
+  },
+  "toastCannotSwitchReaderMode": {
+    "message": "This page cannot be switched to Reader Mode right now."
+  }
+}

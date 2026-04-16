@@ -1,0 +1,32 @@
+{
+  "extName": {
+    "message": "F9read - Edge 沉浸式阅读器模式快捷启动"
+  },
+  "extDescription": {
+    "message": "在网页中按 F9，或点击扩展图标，将当前页面强制改写为 read: 地址以启动 Edge 阅读器模式。"
+  },
+  "actionTitle": {
+    "message": "开启阅读器模式"
+  },
+  "commandOpenReaderMode": {
+    "message": "为当前标签页开启 Edge 阅读器模式"
+  },
+  "errorInvalidPageUrl": {
+    "message": "当前页面地址无效，无法切换到阅读器模式。"
+  },
+  "errorUnsupportedProtocol": {
+    "message": "仅 http/https 页面支持一键切换阅读器模式。"
+  },
+  "errorCannotLocateTab": {
+    "message": "无法定位当前标签页。"
+  },
+  "logPrefix": {
+    "message": "Edge 阅读器模式快捷启动:"
+  },
+  "toastTakeoverFailed": {
+    "message": "扩展未能接管此页的 F9。\n可点击扩展图标重试。"
+  },
+  "toastCannotSwitchReaderMode": {
+    "message": "当前页面暂时无法切换阅读器模式。"
+  }
+}
